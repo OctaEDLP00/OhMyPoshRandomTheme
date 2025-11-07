@@ -1,6 +1,6 @@
 # 🎨 OhMyPoshRandomTheme
 
-A PowerShell module that brings **“Oh My Zsh”-style random themes** to [oh-my-posh](https://ohmyposh.dev).\n
+A PowerShell module that brings **“Oh My Zsh”-style random themes** to [oh-my-posh](https://ohmyposh.dev).<br>
 Automatically picks a random theme each time you open PowerShell — clean, simple, and fully customizable.
 
 ---
