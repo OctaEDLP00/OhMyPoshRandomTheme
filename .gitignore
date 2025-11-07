@@ -1,0 +1,13 @@
+# PowerShell module backups
+*.bak
+*.Backup
+*.zip
+*.nupkg
+
+# Local test configs
+/private/
+*.log
+
+# Windows junk
+Thumbs.db
+.DS_Store
